@@ -1,0 +1,258 @@
+{
+  "EO": {
+    "confirmed_training_own": 403,
+    "confirmed_training_total": 786,
+    "confirmed_cv_correct": 309,
+    "confirmed_cv_total": 403,
+    "folds": [
+      {
+        "fold": 0,
+        "correct": 77,
+        "total": 101,
+        "kernel": [
+          5.0,
+          8.0,
+          0.0,
+          0.35,
+          1.0
+        ],
+        "forest": [
+          "shell",
+          1,
+          0.35,
+          1.0
+        ],
+        "forest_weight": 0.25,
+        "inner_correct": 226,
+        "inner_rows": 302
+      },
+      {
+        "fold": 1,
+        "correct": 78,
+        "total": 101,
+        "kernel": [
+          2.0,
+          3.0,
+          0.0,
+          0.35,
+          1.0
+        ],
+        "forest": [
+          "shell",
+          1,
+          0.35,
+          1.0
+        ],
+        "forest_weight": 0.25,
+        "inner_correct": 225,
+        "inner_rows": 302
+      },
+      {
+        "fold": 2,
+        "correct": 76,
+        "total": 101,
+        "kernel": [
+          2.0,
+          3.0,
+          8.0,
+          0.35,
+          1.0
+        ],
+        "forest": [
+          "raw",
+          1,
+          0.35,
+          1.0
+        ],
+        "forest_weight": 0.5,
+        "inner_correct": 223,
+        "inner_rows": 302
+      },
+      {
+        "fold": 3,
+        "correct": 78,
+        "total": 100,
+        "kernel": [
+          2.0,
+          8.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "forest": [
+          "shell",
+          1,
+          0.35,
+          1.0
+        ],
+        "forest_weight": 0.75,
+        "inner_correct": 226,
+        "inner_rows": 303
+      }
+    ],
+    "candidate_agreement": {
+      "total": 254,
+      "matches": 176,
+      "wen_matches": 161,
+      "majority_matches": 43
+    },
+    "single_candidate": {
+      "total": 243,
+      "matches": 169,
+      "wen_matches": 154,
+      "majority_matches": 37
+    },
+    "multiple_candidates": {
+      "total": 11,
+      "matches": 7,
+      "wen_matches": 7,
+      "majority_matches": 6
+    },
+    "candidate_model": {
+      "kernel": [
+        2.0,
+        8.0,
+        0.0,
+        0.35,
+        1.0
+      ],
+      "forest": [
+        "shell",
+        1,
+        0.35,
+        1.0
+      ],
+      "forest_weight": 0.75,
+      "inner_correct": 307,
+      "inner_rows": 403
+    }
+  },
+  "OE": {
+    "confirmed_training_own": 383,
+    "confirmed_training_total": 786,
+    "confirmed_cv_correct": 295,
+    "confirmed_cv_total": 383,
+    "folds": [
+      {
+        "fold": 0,
+        "correct": 74,
+        "total": 96,
+        "kernel": [
+          2.0,
+          3.0,
+          8.0,
+          0.35,
+          1.0
+        ],
+        "forest": [
+          "shell",
+          2,
+          0.35,
+          1.0
+        ],
+        "forest_weight": 1.0,
+        "inner_correct": 234,
+        "inner_rows": 287
+      },
+      {
+        "fold": 1,
+        "correct": 74,
+        "total": 96,
+        "kernel": [
+          2.0,
+          3.0,
+          0.0,
+          0.35,
+          1.0
+        ],
+        "forest": [
+          "shell",
+          1,
+          0.35,
+          1.0
+        ],
+        "forest_weight": 0.25,
+        "inner_correct": 232,
+        "inner_rows": 287
+      },
+      {
+        "fold": 2,
+        "correct": 72,
+        "total": 96,
+        "kernel": [
+          2.0,
+          3.0,
+          0.0,
+          0.35,
+          1.0
+        ],
+        "forest": [
+          "shell",
+          1,
+          0.35,
+          1.0
+        ],
+        "forest_weight": 1.0,
+        "inner_correct": 229,
+        "inner_rows": 287
+      },
+      {
+        "fold": 3,
+        "correct": 75,
+        "total": 95,
+        "kernel": [
+          2.0,
+          3.0,
+          0.0,
+          0.35,
+          1.0
+        ],
+        "forest": [
+          "raw",
+          1,
+          0.35,
+          1.0
+        ],
+        "forest_weight": 0.25,
+        "inner_correct": 225,
+        "inner_rows": 288
+      }
+    ],
+    "candidate_agreement": {
+      "total": 252,
+      "matches": 178,
+      "wen_matches": 177,
+      "majority_matches": 49
+    },
+    "single_candidate": {
+      "total": 245,
+      "matches": 174,
+      "wen_matches": 173,
+      "majority_matches": 42
+    },
+    "multiple_candidates": {
+      "total": 7,
+      "matches": 4,
+      "wen_matches": 4,
+      "majority_matches": 7
+    },
+    "candidate_model": {
+      "kernel": [
+        2.0,
+        3.0,
+        0.0,
+        0.35,
+        1.0
+      ],
+      "forest": [
+        "shell",
+        1,
+        0.35,
+        1.0
+      ],
+      "forest_weight": 1.0,
+      "inner_correct": 317,
+      "inner_rows": 383
+    }
+  }
+}

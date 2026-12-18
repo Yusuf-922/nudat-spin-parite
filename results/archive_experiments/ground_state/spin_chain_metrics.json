@@ -1,0 +1,32 @@
+{
+  "EO": {
+    "configurations": 72,
+    "selected": [
+      2.0,
+      12.0,
+      0.35,
+      0.0
+    ],
+    "cv_accuracy": 0.6647058823529411,
+    "correct": 187,
+    "test_rows": 318,
+    "accuracy": 0.5880503144654088,
+    "reference": 0.716,
+    "exceeds_reference": false
+  },
+  "OE": {
+    "configurations": 72,
+    "selected": [
+      2.0,
+      2.0,
+      0.35,
+      0.65
+    ],
+    "cv_accuracy": 0.6594202898550725,
+    "correct": 208,
+    "test_rows": 314,
+    "accuracy": 0.6624203821656051,
+    "reference": 0.793,
+    "exceeds_reference": false
+  }
+}

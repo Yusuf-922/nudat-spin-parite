@@ -1,0 +1,40 @@
+{
+  "EO": {
+    "confirmed_train": 85,
+    "tentative_train": 44,
+    "configurations": 540,
+    "selected": [
+      2,
+      3,
+      4,
+      0.35,
+      1.0
+    ],
+    "cv_accuracy": 0.6852941176470588,
+    "previous_cv_accuracy": 0.6352941176470588,
+    "correct": 186,
+    "test_rows": 318,
+    "accuracy": 0.5849056603773585,
+    "reference": 0.716,
+    "exceeds_reference": false
+  },
+  "OE": {
+    "confirmed_train": 69,
+    "tentative_train": 49,
+    "configurations": 540,
+    "selected": [
+      8,
+      3,
+      12,
+      1.0,
+      1.0
+    ],
+    "cv_accuracy": 0.6376811594202898,
+    "previous_cv_accuracy": 0.605072463768116,
+    "correct": 189,
+    "test_rows": 314,
+    "accuracy": 0.6019108280254777,
+    "reference": 0.793,
+    "exceeds_reference": false
+  }
+}

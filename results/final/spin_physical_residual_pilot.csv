@@ -1,0 +1,7 @@
+﻿repeat,category,width,strength,correct,total,baseline_correct
+1,EO,2.0,6.0,84,101,86
+1,EO,1.0,6.0,84,101,86
+1,EO,2.0,2.5,85,101,86
+2,EO,2.0,6.0,69,101,70
+2,EO,1.0,6.0,69,101,70
+2,EO,2.0,2.5,67,101,70

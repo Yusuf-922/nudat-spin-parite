@@ -1,0 +1,21 @@
+﻿repeat,category,correct,test_rows,accuracy,model
+1,EO,86,101,0.8514851485148515,adaptive ensemble
+1,OE,82,96,0.8541666666666666,adaptive distance with even-even neighbor deformation
+2,EO,70,101,0.693069306930693,adaptive ensemble
+2,OE,79,96,0.8229166666666666,adaptive distance with even-even neighbor deformation
+3,EO,80,101,0.7920792079207921,adaptive ensemble
+3,OE,76,96,0.7916666666666666,adaptive distance with even-even neighbor deformation
+4,EO,77,101,0.7623762376237624,adaptive ensemble
+4,OE,77,96,0.8020833333333334,adaptive distance with even-even neighbor deformation
+5,EO,81,101,0.801980198019802,adaptive ensemble
+5,OE,79,96,0.8229166666666666,adaptive distance with even-even neighbor deformation
+6,EO,81,101,0.801980198019802,adaptive ensemble
+6,OE,82,96,0.8541666666666666,adaptive distance with even-even neighbor deformation
+7,EO,80,101,0.7920792079207921,adaptive ensemble
+7,OE,78,96,0.8125,adaptive distance with even-even neighbor deformation
+8,EO,80,101,0.7920792079207921,adaptive ensemble
+8,OE,73,96,0.7604166666666666,adaptive distance with even-even neighbor deformation
+9,EO,78,101,0.7722772277227723,adaptive ensemble
+9,OE,70,96,0.7291666666666666,adaptive distance with even-even neighbor deformation
+10,EO,76,101,0.7524752475247525,adaptive ensemble
+10,OE,81,96,0.84375,adaptive distance with even-even neighbor deformation

@@ -1,0 +1,7 @@
+﻿metric,value
+total_rows,4361.0
+selected_columns,16.0
+rows_with_any_nan,3094.0
+rows_with_any_nan_percent,70.9470304975923
+complete_case_rows,1267.0
+complete_case_percent,29.052969502407706

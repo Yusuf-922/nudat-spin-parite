@@ -1,0 +1,40 @@
+{
+  "EO": {
+    "configurations": 540,
+    "kernel": [
+      2,
+      3,
+      4,
+      0.35
+    ],
+    "update": [
+      0,
+      1.0
+    ],
+    "cv_accuracy": 0.6852941176470588,
+    "correct": 186,
+    "test_rows": 318,
+    "accuracy": 0.5849056603773585,
+    "reference": 0.716,
+    "exceeds_reference": false
+  },
+  "OE": {
+    "configurations": 540,
+    "kernel": [
+      8,
+      3,
+      12,
+      0.35
+    ],
+    "update": [
+      2,
+      1.0
+    ],
+    "cv_accuracy": 0.6413043478260869,
+    "correct": 189,
+    "test_rows": 314,
+    "accuracy": 0.6019108280254777,
+    "reference": 0.793,
+    "exceeds_reference": false
+  }
+}

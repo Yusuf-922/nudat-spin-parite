@@ -1,0 +1,318 @@
+{
+  "EO": {
+    "incumbent_accuracy": 0.7549668874172185,
+    "validation_correct": 72,
+    "validation_rows": 101,
+    "validation_accuracy": 0.7128712871287128,
+    "alternatives": [
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, n_estimators=60, random_state=700)",
+        "features": "shell",
+        "accuracy": 0.7582781456953642
+      },
+      {
+        "estimator": "ExtraTreesClassifier(n_estimators=60, random_state=700)",
+        "features": "shell",
+        "accuracy": 0.7317880794701986
+      },
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, min_samples_leaf=2, n_estimators=60,\n                     random_state=700)",
+        "features": "shell",
+        "accuracy": 0.7284768211920529
+      },
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, n_estimators=60, random_state=700)",
+        "features": "raw",
+        "accuracy": 0.7218543046357616
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.05)",
+        "features": "shell",
+        "accuracy": 0.7152317880794702
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.05)",
+        "features": "shell",
+        "accuracy": 0.7152317880794702
+      },
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, min_samples_leaf=4, n_estimators=60,\n                     random_state=700)",
+        "features": "shell",
+        "accuracy": 0.7036423841059603
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.01)",
+        "features": "shell",
+        "accuracy": 0.6870860927152318
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.01)",
+        "features": "shell",
+        "accuracy": 0.6837748344370861
+      },
+      {
+        "estimator": "ExtraTreesClassifier(min_samples_leaf=2, n_estimators=60, random_state=700)",
+        "features": "shell",
+        "accuracy": 0.6804635761589404
+      },
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, min_samples_leaf=2, n_estimators=60,\n                     random_state=700)",
+        "features": "raw",
+        "accuracy": 0.6771523178807947
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.05)",
+        "features": "shell",
+        "accuracy": 0.6771523178807947
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.05)",
+        "features": "raw",
+        "accuracy": 0.6672185430463576
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.05)",
+        "features": "raw",
+        "accuracy": 0.6655629139072847
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.01)",
+        "features": "raw",
+        "accuracy": 0.6291390728476821
+      },
+      {
+        "estimator": "ExtraTreesClassifier(min_samples_leaf=4, n_estimators=60, random_state=700)",
+        "features": "shell",
+        "accuracy": 0.609271523178808
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.001)",
+        "features": "shell",
+        "accuracy": 0.5993377483443708
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.05)",
+        "features": "raw",
+        "accuracy": 0.5960264900662252
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.01)",
+        "features": "shell",
+        "accuracy": 0.5960264900662252
+      },
+      {
+        "estimator": "ExtraTreesClassifier(n_estimators=60, random_state=700)",
+        "features": "raw",
+        "accuracy": 0.5910596026490066
+      },
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, min_samples_leaf=4, n_estimators=60,\n                     random_state=700)",
+        "features": "raw",
+        "accuracy": 0.5860927152317881
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.01)",
+        "features": "raw",
+        "accuracy": 0.5811258278145696
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.001)",
+        "features": "shell",
+        "accuracy": 0.5728476821192053
+      },
+      {
+        "estimator": "ExtraTreesClassifier(min_samples_leaf=2, n_estimators=60, random_state=700)",
+        "features": "raw",
+        "accuracy": 0.5562913907284768
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.01)",
+        "features": "raw",
+        "accuracy": 0.5016556291390728
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.001)",
+        "features": "shell",
+        "accuracy": 0.4735099337748344
+      },
+      {
+        "estimator": "ExtraTreesClassifier(min_samples_leaf=4, n_estimators=60, random_state=700)",
+        "features": "raw",
+        "accuracy": 0.4685430463576159
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.001)",
+        "features": "raw",
+        "accuracy": 0.46357615894039733
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.001)",
+        "features": "raw",
+        "accuracy": 0.4271523178807947
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.001)",
+        "features": "raw",
+        "accuracy": 0.38741721854304634
+      }
+    ]
+  },
+  "OE": {
+    "incumbent_accuracy": 0.7822299651567944,
+    "validation_correct": 78,
+    "validation_rows": 96,
+    "validation_accuracy": 0.8125,
+    "alternatives": [
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, n_estimators=60, random_state=700)",
+        "features": "shell",
+        "accuracy": 0.789198606271777
+      },
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, min_samples_leaf=2, n_estimators=60,\n                     random_state=700)",
+        "features": "shell",
+        "accuracy": 0.7735191637630662
+      },
+      {
+        "estimator": "ExtraTreesClassifier(n_estimators=60, random_state=700)",
+        "features": "shell",
+        "accuracy": 0.7682926829268293
+      },
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, n_estimators=60, random_state=700)",
+        "features": "raw",
+        "accuracy": 0.7630662020905923
+      },
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, min_samples_leaf=2, n_estimators=60,\n                     random_state=700)",
+        "features": "raw",
+        "accuracy": 0.759581881533101
+      },
+      {
+        "estimator": "ExtraTreesClassifier(n_estimators=60, random_state=700)",
+        "features": "raw",
+        "accuracy": 0.7491289198606271
+      },
+      {
+        "estimator": "ExtraTreesClassifier(min_samples_leaf=2, n_estimators=60, random_state=700)",
+        "features": "shell",
+        "accuracy": 0.735191637630662
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.05)",
+        "features": "raw",
+        "accuracy": 0.7317073170731707
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.01)",
+        "features": "raw",
+        "accuracy": 0.7247386759581882
+      },
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, min_samples_leaf=4, n_estimators=60,\n                     random_state=700)",
+        "features": "shell",
+        "accuracy": 0.7247386759581882
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.05)",
+        "features": "raw",
+        "accuracy": 0.7212543554006968
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.01)",
+        "features": "shell",
+        "accuracy": 0.7003484320557491
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.01)",
+        "features": "shell",
+        "accuracy": 0.6916376306620209
+      },
+      {
+        "estimator": "ExtraTreesClassifier(min_samples_leaf=2, n_estimators=60, random_state=700)",
+        "features": "raw",
+        "accuracy": 0.6724738675958188
+      },
+      {
+        "estimator": "ExtraTreesClassifier(min_samples_leaf=4, n_estimators=60, random_state=700)",
+        "features": "shell",
+        "accuracy": 0.6689895470383276
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.05)",
+        "features": "shell",
+        "accuracy": 0.6689895470383276
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.05)",
+        "features": "shell",
+        "accuracy": 0.6689895470383276
+      },
+      {
+        "estimator": "ExtraTreesClassifier(max_features=1.0, min_samples_leaf=4, n_estimators=60,\n                     random_state=700)",
+        "features": "raw",
+        "accuracy": 0.6515679442508711
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.01)",
+        "features": "raw",
+        "accuracy": 0.6498257839721254
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.001)",
+        "features": "shell",
+        "accuracy": 0.6358885017421603
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.05)",
+        "features": "shell",
+        "accuracy": 0.6306620209059234
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.01)",
+        "features": "shell",
+        "accuracy": 0.6010452961672473
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.05)",
+        "features": "raw",
+        "accuracy": 0.5993031358885017
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.001)",
+        "features": "shell",
+        "accuracy": 0.5888501742160279
+      },
+      {
+        "estimator": "ExtraTreesClassifier(min_samples_leaf=4, n_estimators=60, random_state=700)",
+        "features": "raw",
+        "accuracy": 0.5818815331010453
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.01)",
+        "features": "raw",
+        "accuracy": 0.5487804878048781
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.001)",
+        "features": "shell",
+        "accuracy": 0.5348432055749129
+      },
+      {
+        "estimator": "SVC(C=50, gamma=0.001)",
+        "features": "raw",
+        "accuracy": 0.5296167247386759
+      },
+      {
+        "estimator": "SVC(C=10, gamma=0.001)",
+        "features": "raw",
+        "accuracy": 0.4843205574912892
+      },
+      {
+        "estimator": "SVC(C=1, gamma=0.001)",
+        "features": "raw",
+        "accuracy": 0.3867595818815331
+      }
+    ]
+  }
+}

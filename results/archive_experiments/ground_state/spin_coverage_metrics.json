@@ -1,0 +1,76 @@
+{
+  "EO": {
+    "configurations": 540,
+    "settings": [
+      [
+        8,
+        8,
+        12,
+        0.35,
+        0.15
+      ],
+      [
+        8,
+        8,
+        12,
+        0.0,
+        0.15
+      ],
+      [
+        4,
+        8,
+        0,
+        1.0,
+        1.0
+      ]
+    ],
+    "coverage_cv_counts": [
+      184,
+      92,
+      64
+    ],
+    "selected_cv_accuracy": 0.7147058823529412,
+    "correct": 179,
+    "test_rows": 318,
+    "accuracy": 0.5628930817610063,
+    "reference": 0.716,
+    "exceeds_reference": false
+  },
+  "OE": {
+    "configurations": 540,
+    "settings": [
+      [
+        8,
+        3,
+        4,
+        1.0,
+        1.0
+      ],
+      [
+        8,
+        3,
+        12,
+        1.0,
+        1.0
+      ],
+      [
+        8,
+        1,
+        12,
+        0.0,
+        0.15
+      ]
+    ],
+    "coverage_cv_counts": [
+      195,
+      57,
+      24
+    ],
+    "selected_cv_accuracy": 0.6811594202898551,
+    "correct": 181,
+    "test_rows": 314,
+    "accuracy": 0.5764331210191083,
+    "reference": 0.793,
+    "exceeds_reference": false
+  }
+}

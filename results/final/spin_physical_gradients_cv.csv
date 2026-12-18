@@ -1,0 +1,13 @@
+﻿repeat,category,model,features,confirmed_train,cv_correct,cv_rows,cv_accuracy,baseline_cv,gain,available_separation_gradient,available_pairing_gradient
+1,EO,linear,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,302,65,302,0.2152317880794702,0.7615894039735099,-0.5463576158940397,298,282
+1,EO,rbf,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,302,85,302,0.2814569536423841,0.7615894039735099,-0.48013245033112584,298,282
+1,EO,extra_trees,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,302,165,302,0.5463576158940397,0.7615894039735099,-0.2152317880794702,298,282
+1,OE,linear,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,287,79,287,0.27526132404181186,0.7700348432055749,-0.49477351916376305,281,260
+1,OE,rbf,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,287,97,287,0.33797909407665505,0.7700348432055749,-0.43205574912891986,281,260
+1,OE,extra_trees,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,287,181,287,0.6306620209059234,0.7700348432055749,-0.13937282229965153,281,260
+2,EO,linear,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,302,63,302,0.20860927152317882,0.8245033112582781,-0.6158940397350994,300,284
+2,EO,rbf,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,302,96,302,0.31788079470198677,0.8245033112582781,-0.5066225165562914,300,284
+2,EO,extra_trees,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,302,188,302,0.6225165562913907,0.8245033112582781,-0.20198675496688745,300,284
+2,OE,linear,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,287,84,287,0.2926829268292683,0.7979094076655052,-0.505226480836237,281,260
+2,OE,rbf,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,287,101,287,0.3519163763066202,0.7979094076655052,-0.445993031358885,281,260
+2,OE,extra_trees,z+n+separation_gradient+separation_curvature+pairing_gradient+pairing_curvature,287,204,287,0.710801393728223,0.7979094076655052,-0.08710801393728218,281,260

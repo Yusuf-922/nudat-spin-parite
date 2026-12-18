@@ -1,0 +1,762 @@
+[
+  {
+    "repeat": 1,
+    "category": "EO",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      8.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.0,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 1,
+    "category": "EO",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      2,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 1,
+    "category": "OE",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      8.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "raw",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.75
+  },
+  {
+    "repeat": 1,
+    "category": "OE",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "raw",
+      1,
+      0.0,
+      1.0
+    ],
+    "forest_weight": 0.25
+  },
+  {
+    "repeat": 2,
+    "category": "EO",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      8.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 2,
+    "category": "EO",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.75
+  },
+  {
+    "repeat": 2,
+    "category": "OE",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      8.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "forest": [
+      "raw",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.0
+  },
+  {
+    "repeat": 2,
+    "category": "OE",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      8.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 3,
+    "category": "EO",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      8.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.5
+  },
+  {
+    "repeat": 3,
+    "category": "EO",
+    "training": "supported",
+    "kernel": [
+      5.0,
+      3.0,
+      0.0,
+      0.35,
+      0.5
+    ],
+    "forest": [
+      "raw",
+      1,
+      0.35,
+      0.5
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 3,
+    "category": "OE",
+    "training": "confirmed",
+    "kernel": [
+      5.0,
+      8.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 3,
+    "category": "OE",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      0.5
+    ],
+    "forest_weight": 0.25
+  },
+  {
+    "repeat": 4,
+    "category": "EO",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      8.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.5
+  },
+  {
+    "repeat": 4,
+    "category": "EO",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      8.0,
+      0.0,
+      0.35,
+      0.5
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.75
+  },
+  {
+    "repeat": 4,
+    "category": "OE",
+    "training": "confirmed",
+    "kernel": [
+      5.0,
+      8.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.75
+  },
+  {
+    "repeat": 4,
+    "category": "OE",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      0.5
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 5,
+    "category": "EO",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      8.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.75
+  },
+  {
+    "repeat": 5,
+    "category": "EO",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      0.5
+    ],
+    "forest": [
+      "raw",
+      2,
+      0.0,
+      0.5
+    ],
+    "forest_weight": 0.25
+  },
+  {
+    "repeat": 5,
+    "category": "OE",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.75
+  },
+  {
+    "repeat": 5,
+    "category": "OE",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      8.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.0,
+      0.5
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 6,
+    "category": "EO",
+    "training": "confirmed",
+    "kernel": [
+      5.0,
+      3.0,
+      8.0,
+      0.0,
+      1.0
+    ],
+    "forest": [
+      "raw",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.5
+  },
+  {
+    "repeat": 6,
+    "category": "EO",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      8.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      2,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 6,
+    "category": "OE",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      8.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.5
+  },
+  {
+    "repeat": 6,
+    "category": "OE",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.0,
+      1.0
+    ],
+    "forest_weight": 0.75
+  },
+  {
+    "repeat": 7,
+    "category": "EO",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.0,
+      1.0
+    ],
+    "forest_weight": 0.25
+  },
+  {
+    "repeat": 7,
+    "category": "EO",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 7,
+    "category": "OE",
+    "training": "confirmed",
+    "kernel": [
+      5.0,
+      8.0,
+      8.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.0,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 7,
+    "category": "OE",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      8.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "raw",
+      1,
+      0.0,
+      0.5
+    ],
+    "forest_weight": 0.75
+  },
+  {
+    "repeat": 8,
+    "category": "EO",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      8.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.75
+  },
+  {
+    "repeat": 8,
+    "category": "EO",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      8.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.75
+  },
+  {
+    "repeat": 8,
+    "category": "OE",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "raw",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.25
+  },
+  {
+    "repeat": 8,
+    "category": "OE",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      0.5
+    ],
+    "forest_weight": 0.5
+  },
+  {
+    "repeat": 9,
+    "category": "EO",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.5
+  },
+  {
+    "repeat": 9,
+    "category": "EO",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      8.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "raw",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 9,
+    "category": "OE",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      2,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.25
+  },
+  {
+    "repeat": 9,
+    "category": "OE",
+    "training": "supported",
+    "kernel": [
+      5.0,
+      8.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      4,
+      0.0,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 10,
+    "category": "EO",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      8.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 10,
+    "category": "EO",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      0.5
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 1.0
+  },
+  {
+    "repeat": 10,
+    "category": "OE",
+    "training": "confirmed",
+    "kernel": [
+      2.0,
+      3.0,
+      0.0,
+      0.35,
+      1.0
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.35,
+      1.0
+    ],
+    "forest_weight": 0.25
+  },
+  {
+    "repeat": 10,
+    "category": "OE",
+    "training": "supported",
+    "kernel": [
+      2.0,
+      8.0,
+      0.0,
+      0.35,
+      0.5
+    ],
+    "forest": [
+      "shell",
+      1,
+      0.0,
+      1.0
+    ],
+    "forest_weight": 1.0
+  }
+]

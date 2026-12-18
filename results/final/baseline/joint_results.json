@@ -1,0 +1,22 @@
+{
+  "model": {
+    "distance": "manhattan",
+    "scale": 4,
+    "different_even_odd_weight": 0
+  },
+  "candidate_count": 112,
+  "training_cv_accuracy": 0.6070336391437309,
+  "rows": 2263,
+  "training_rows": 436,
+  "test_rows": 1827,
+  "training_nuclides": 375,
+  "test_nuclides": 1556,
+  "exact_correct": 1054,
+  "exact_accuracy": 0.5769020251778872,
+  "spin_accuracy": 0.5905856595511768,
+  "parity_accuracy": 0.7931034482758621,
+  "majority_baseline_label": "0+",
+  "majority_baseline_accuracy": 0.3749315818281336,
+  "test_nuclides_with_multiple_joint_labels": 260,
+  "maximum_possible_test_accuracy_for_one_label_per_nuclide": 0.8516694033935414
+}

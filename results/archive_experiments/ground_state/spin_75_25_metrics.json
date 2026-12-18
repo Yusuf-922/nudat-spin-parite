@@ -1,0 +1,42 @@
+{
+  "seed": 4921,
+  "validation_fraction": 0.25,
+  "categories": {
+    "EE": {
+      "train_rows": 634,
+      "validation_rows": 212,
+      "correct": 212,
+      "accuracy": 1.0,
+      "selected_model_cv_accuracy": 1.0,
+      "reference_accuracy": null,
+      "exceeds_reference": null
+    },
+    "EO": {
+      "train_rows": 302,
+      "validation_rows": 101,
+      "correct": 75,
+      "accuracy": 0.7425742574257426,
+      "selected_model_cv_accuracy": 0.7450331125827815,
+      "reference_accuracy": 0.716,
+      "exceeds_reference": true
+    },
+    "OE": {
+      "train_rows": 287,
+      "validation_rows": 96,
+      "correct": 75,
+      "accuracy": 0.78125,
+      "selected_model_cv_accuracy": 0.7831010452961672,
+      "reference_accuracy": 0.793,
+      "exceeds_reference": false
+    },
+    "OO": {
+      "train_rows": 256,
+      "validation_rows": 86,
+      "correct": 29,
+      "accuracy": 0.3372093023255814,
+      "selected_model_cv_accuracy": 0.3857421875,
+      "reference_accuracy": null,
+      "exceeds_reference": null
+    }
+  }
+}

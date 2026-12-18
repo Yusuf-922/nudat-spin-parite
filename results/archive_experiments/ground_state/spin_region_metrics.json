@@ -1,0 +1,24 @@
+{
+  "EO": {
+    "cv_accuracy": 0.5970588235294118,
+    "configuration": [
+      0.8,
+      100.0,
+      0.15
+    ],
+    "correct": 177,
+    "test_rows": 318,
+    "accuracy": 0.5566037735849056
+  },
+  "OE": {
+    "cv_accuracy": 0.5869565217391305,
+    "configuration": [
+      0.4,
+      8.0,
+      0.15
+    ],
+    "correct": 174,
+    "test_rows": 314,
+    "accuracy": 0.554140127388535
+  }
+}

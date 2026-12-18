@@ -1,0 +1,5 @@
+﻿repeat,category,features,strength,correct,total,baseline_correct
+1,EO,excitation+deformation,3.0,85,101,86
+1,OE,separation+excitation,2.0,80,96,81
+2,EO,excitation+deformation,3.0,70,101,70
+2,OE,separation+excitation,2.0,73,96,76

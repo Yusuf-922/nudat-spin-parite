@@ -1,0 +1,44 @@
+{
+  "train_rows": 391,
+  "test_rows": 1579,
+  "correct": 1436,
+  "accuracy": 0.9094363521215959,
+  "categories": {
+    "EE": {
+      "train_rows": 175,
+      "test_rows": 671,
+      "correct": 671,
+      "accuracy": 1.0,
+      "mode_accuracy": 1.0,
+      "best_candidate_cv_accuracy": 1.0,
+      "selected_model_cv_accuracy": 1.0
+    },
+    "EO": {
+      "train_rows": 83,
+      "test_rows": 318,
+      "correct": 283,
+      "accuracy": 0.889937106918239,
+      "mode_accuracy": 0.49056603773584906,
+      "best_candidate_cv_accuracy": 0.9493975903614458,
+      "selected_model_cv_accuracy": 0.9493975903614458
+    },
+    "OE": {
+      "train_rows": 70,
+      "test_rows": 313,
+      "correct": 269,
+      "accuracy": 0.8594249201277955,
+      "mode_accuracy": 0.5559105431309904,
+      "best_candidate_cv_accuracy": 0.9285714285714286,
+      "selected_model_cv_accuracy": 0.9285714285714286
+    },
+    "OO": {
+      "train_rows": 63,
+      "test_rows": 277,
+      "correct": 213,
+      "accuracy": 0.7689530685920578,
+      "mode_accuracy": 0.592057761732852,
+      "best_candidate_cv_accuracy": 0.7619047619047619,
+      "selected_model_cv_accuracy": 0.7619047619047619
+    }
+  }
+}

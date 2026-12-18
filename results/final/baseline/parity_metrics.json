@@ -1,0 +1,18 @@
+{
+  "model": "shell penalty=10 k=5 power=2",
+  "configurations": 782,
+  "training_cv_accuracy": 0.8496023138105567,
+  "train_rows": 461,
+  "test_rows": 1897,
+  "test_fraction": 0.8044953350296862,
+  "test_correct": 1551,
+  "test_accuracy": 0.8176067474960463,
+  "balanced_test_accuracy": 0.7825587125387419,
+  "test_majority_accuracy": 0.6889826041117554,
+  "test_confusion": {
+    "actual_0_predicted_0": 407,
+    "actual_0_predicted_1": 183,
+    "actual_1_predicted_0": 163,
+    "actual_1_predicted_1": 1144
+  }
+}

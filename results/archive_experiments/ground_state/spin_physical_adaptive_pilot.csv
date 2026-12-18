@@ -1,0 +1,17 @@
+﻿repeat,category,extra_id,features,strength,correct,total,accuracy
+1,EO,29,excitation+deformation,6.0,85,101,0.8415841584158416
+1,EO,7,excitation,2.5,85,101,0.8415841584158416
+1,EO,22,pairing+excitation,2.5,85,101,0.8415841584158416
+1,EO,17,separation+excitation,6.0,84,101,0.8316831683168316
+1,OE,26,pairing+deformation,6.0,83,96,0.8645833333333334
+1,OE,16,separation+excitation,2.5,80,96,0.8333333333333334
+1,OE,11,deformation,6.0,82,96,0.8541666666666666
+1,OE,28,excitation+deformation,2.5,82,96,0.8541666666666666
+2,EO,29,excitation+deformation,6.0,68,101,0.6732673267326733
+2,EO,7,excitation,2.5,68,101,0.6732673267326733
+2,EO,22,pairing+excitation,2.5,67,101,0.6633663366336634
+2,EO,17,separation+excitation,6.0,70,101,0.693069306930693
+2,OE,26,pairing+deformation,6.0,76,96,0.7916666666666666
+2,OE,16,separation+excitation,2.5,72,96,0.75
+2,OE,11,deformation,6.0,79,96,0.8229166666666666
+2,OE,28,excitation+deformation,2.5,73,96,0.7604166666666666
